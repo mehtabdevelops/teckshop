@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    // Allow absolute imports from the project root
+    "baseUrl": ".",
+    // Define explicit path aliases so `@/components/*`, `@/lib/*`, etc. resolve to the correct directories
+    "paths": {
+      "@/app/*": ["src/app/*"],
+      "@/components/*": ["src/components/*"],
+      "@/lib/*": ["src/lib/*"],
+      "@/*": ["src/*"]
+    }
+  }
+}
